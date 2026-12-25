@@ -50,6 +50,16 @@ LD_LIBRARY_PATH=/workspace/.local/syslibs/usr/lib/x86_64-linux-gnu python3 tests
 
 원자료(`work/youngkkl-raw/`)에서 데이터를 다시 만들려면: `python3 tools/build_data.py`
 
+## 배포 (GitHub Pages)
+
+`fearofdata/youngkkl` (public) 저장소를 만든 뒤:
+
+```bash
+bash tools/deploy.sh
+```
+
+→ https://fearofdata.github.io/youngkkl/ (main 브랜치 루트, `.nojekyll` 포함)
+
 ## 면책
 
 참고용 추정치이며 정확한 세액·반환액은 국세청·고용노동부·노무사/세무사 확인 필요

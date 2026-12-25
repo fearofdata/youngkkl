@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fearofdata.github.io/youngkkl/sitemap.xml
